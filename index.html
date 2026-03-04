@@ -245,8 +245,8 @@ form.addEventListener('submit', function(e){
     : "-";
 
   const message = `
-FORMULIR PERMINTAAN PENGIRIMAN
-MyBKurier
+*FORMULIR PERMINTAAN PENGIRIMAN*
+*_From MyBKurier_*
 
 Nama Barang  : ${barang}
 Pengirim     : ${pengirim}
@@ -261,9 +261,9 @@ Kode Promo   : ${promo}
 Catatan:
 ${note}
 
-Terima kasih telah mempercayakan pengiriman Anda kepada MyBKurier.
-Permintaan Anda akan segera kami proses.
-Solusi Cepat, Pelayanan Tepat.
+*Terima kasih telah mempercayakan pengiriman Anda kepada MyBKurier.
+Permintaan Anda akan segera kami proses.*
+*Solusi Cepat, Pelayanan Tepat.*
 `;
 
   const encoded = encodeURIComponent(message);
